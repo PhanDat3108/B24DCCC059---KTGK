@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { Form, Input, InputNumber, Modal, Select, Row, Col } from 'antd';
 import { useModel } from 'umi';
+import { QuanLyPhongHoc } from '@/services/QuanLyPhongHoc/typing';
 
 const FormPhongHoc = () => {
     const { visibleForm, setVisibleForm, record, postModel } = useModel('QuanLyPhongHoc.quanlyphonghoc');
@@ -21,7 +22,7 @@ const FormPhongHoc = () => {
 
     return (
         <Modal
-            open={visibleForm}
+            visible={visibleForm}
             title={record?._id ? 'Chỉnh sửa phòng học' : 'Thêm mới phòng học'}
             onCancel={() => setVisibleForm(false)}
             onOk={() => form.submit()}
@@ -68,8 +69,8 @@ const FormPhongHoc = () => {
                             rules={[{ required: true, message: 'Vui lòng chọn loại phòng!' }]}
                         >
                             <Select placeholder="Chọn loại phòng">
-                                {/* Render Option tự động từ Enum */}
-                                {['Lý thuyết', 'Thực hành', 'Hội trường'].map(val => (
+
+                                {Object.values(QuanLyPhongHoc.EnumLoaiPhong).map(val => (
                                     <Select.Option key={val} value={val}>{val}</Select.Option>
                                 ))}
                             </Select>
@@ -84,7 +85,9 @@ const FormPhongHoc = () => {
                                 { required: true, message: 'Vui lòng nhập số chỗ ngồi!' },
                                 () => ({
                                     validator(_, value) {
-                                        if (value === undefined || value === null) return Promise.resolve();
+
+                                        if (value === undefined || value === null || value === '') return Promise.resolve();
+                                        if (isNaN(Number(value))) return Promise.reject(new Error('Định dạng không hợp lệ'));
                                         if (value < 10) return Promise.reject(new Error('Tối thiểu 10 chỗ'));
                                         if (value > 200) return Promise.reject(new Error('Tối đa 200 chỗ'));
                                         return Promise.resolve();
@@ -103,9 +106,11 @@ const FormPhongHoc = () => {
                     rules={[{ required: true, message: 'Vui lòng chọn người phụ trách!' }]}
                 >
                     <Select placeholder="Chọn người phụ trách">
-                        <Select.Option value="Phan Lê Tiến Đạt">Phan Lê Tiến Đạt</Select.Option>
-                        <Select.Option value="Nguyễn Văn A">Nguyễn Văn A</Select.Option>
-                        <Select.Option value="Trần Thị B">Trần Thị B</Select.Option>
+                        {QuanLyPhongHoc.DanhSachNguoiPhuTrach.map((nguoi) => (
+                            <Select.Option key={nguoi} value={nguoi}>
+                                {nguoi}
+                            </Select.Option>
+                        ))}
                     </Select>
                 </Form.Item>
             </Form>

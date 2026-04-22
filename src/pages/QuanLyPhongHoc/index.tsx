@@ -5,6 +5,7 @@ import { useModel } from 'umi';
 import moment from 'moment';
 import FormPhongHoc from './components/Form';
 import { ColumnsType } from 'antd/es/table';
+import { QuanLyPhongHoc } from '@/services/QuanLyPhongHoc/typing';
 
 const QuanLyPhongHocPage = () => {
     const { danhSach, deleteModel, handleEdit, setVisibleForm, setRecord } = useModel('QuanLyPhongHoc.quanlyphonghoc');
@@ -32,7 +33,7 @@ const QuanLyPhongHocPage = () => {
             title: 'Loại phòng',
             dataIndex: 'loaiPhong',
             width: 140,
-            // Lấy danh sách Enum tự động làm Filter
+
             filters: Object.values(QuanLyPhongHoc.EnumLoaiPhong).map(val => ({ text: val, value: val })),
             onFilter: (value, record) => record.loaiPhong === value,
             render: (val) => {
@@ -71,8 +72,8 @@ const QuanLyPhongHocPage = () => {
                     </Tooltip>
                     <Tooltip title={record.soChoNgoi >= 30 ? "Không thể xóa phòng từ 30 chỗ trở lên" : "Xóa"}>
                         <Popconfirm
-                            title="Xóa phòng học"
-                            description="Bạn có chắc chắn muốn xóa phòng học này?"
+                            title="Bạn có chắc chắn muốn xóa phòng học này?"
+
                             onConfirm={() => deleteModel(record._id)}
                             disabled={record.soChoNgoi >= 30}
                             placement="topLeft"
@@ -95,11 +96,11 @@ const QuanLyPhongHocPage = () => {
 
     return (
         <Card title="Quản lý phòng học">
-            <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 16 }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 16, flexWrap: 'wrap', gap: '10px' }}>
                 <Input
                     placeholder="Tìm kiếm theo mã, tên phòng..."
                     prefix={<SearchOutlined />}
-                    style={{ width: 300 }}
+                    style={{ width: '100%', maxWidth: 300 }}
                     allowClear
                     onChange={(e) => setSearchText(e.target.value)}
                 />
@@ -121,7 +122,7 @@ const QuanLyPhongHocPage = () => {
                 rowKey="_id"
                 pagination={{ pageSize: 10 }}
                 bordered
-                scroll={{ x: 1000 }} // Giúp bảng responsive không bị vỡ giao diện trên màn nhỏ
+                scroll={{ x: 1000 }}
             />
 
             <FormPhongHoc />

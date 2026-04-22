@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { message } from 'antd';
+import { QuanLyPhongHoc } from '@/services/QuanLyPhongHoc/typing';
 
 export default () => {
     const [danhSach, setDanhSach] = useState<QuanLyPhongHoc.IRecord[]>([]);
@@ -22,7 +23,6 @@ export default () => {
     const postModel = (values: QuanLyPhongHoc.IRecord) => {
         const currentData = [...danhSach];
 
-        // Check trùng lặp (bỏ qua chính nó nếu đang edit)
         const isDuplicateMa = currentData.some(x => x.maPhong === values.maPhong && x._id !== values._id);
         const isDuplicateTen = currentData.some(x => x.tenPhong === values.tenPhong && x._id !== values._id);
 
