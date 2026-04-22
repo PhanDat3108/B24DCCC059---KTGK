@@ -1,0 +1,46 @@
+yarn run v1.22.22
+$ tsc --noEmit
+src/components/Loading/index.tsx(1,26): error TS6133: 'HomeOutlined' is declared but its value is never read.
+src/components/OIDCBounder/index.tsx(11,24): error TS6133: 'hasAuthParams' is declared but its value is never read.
+src/components/OIDCBounder/index.tsx(13,1): error TS6133: 'LoadingPage' is declared but its value is never read.
+src/components/OIDCBounder/index.tsx(18,7): error TS2322: Type '({ children }: { children?: ReactNode; }) => ReactNode' is not assignable to type 'FC<{}>'.
+  Type 'ReactNode' is not assignable to type 'ReactElement<any, any> | null'.
+    Type 'undefined' is not assignable to type 'ReactElement<any, any> | null'.
+src/components/OIDCBounder/index.tsx(22,8): error TS6133: 'isUnauth' is declared but its value is never read.
+src/components/OIDCBounder/index.tsx(23,6): error TS6133: 'timeout' is declared but its value is never read.
+src/components/OIDCBounder/index.tsx(46,8): error TS6133: 'handleLogin' is declared but its value is never read.
+src/components/OneSignalBounder/index.tsx(43,9): error TS6133: 'top' is declared but its value is never read.
+src/components/OneSignalBounder/index.tsx(57,8): error TS6133: 'receiveMessage' is declared but its value is never read.
+src/models/QuanLyPhongHoc/quanlyphonghoc.ts(47,21): error TS2322: Type '{ updatedAt: string; _id: string; maPhong: string; tenPhong: string; soChoNgoi: number; loaiPhong: string; nguoiPhuTrach: string; }' is not assignable to type 'IRecord'.
+  Object literal may only specify known properties, and 'updatedAt' does not exist in type 'IRecord'.
+src/models/QuanLyPhongHoc/quanlyphonghoc.ts(56,17): error TS2322: Type '{ _id: string; createdAt: string; maPhong: string; tenPhong: string; soChoNgoi: number; loaiPhong: string; nguoiPhuTrach: string; }' is not assignable to type 'IRecord'.
+  Object literal may only specify known properties, and 'createdAt' does not exist in type 'IRecord'.
+src/models/tienich/caidat.ts(68,33): error TS7030: Not all code paths return a value.
+src/pages/QuanLyPhongHoc/components/Form.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/pages/QuanLyPhongHoc/components/Form.tsx(6,13): error TS2339: Property 'visibleForm' does not exist on type '{ sort: { _id?: 1 | -1 | undefined; ma?: 1 | -1 | undefined; ten?: 1 | -1 | undefined; createdAt?: 1 | -1 | undefined; updatedAt?: 1 | -1 | undefined; } | undefined; setSort: Dispatch<SetStateAction<{ _id?: 1 | ... 1 more ... | undefined; ma?: 1 | ... 1 more ... | undefined; ten?: 1 | ... 1 more ... | undefined; cre...'.
+src/pages/QuanLyPhongHoc/components/Form.tsx(6,26): error TS2339: Property 'setVisibleForm' does not exist on type '{ sort: { _id?: 1 | -1 | undefined; ma?: 1 | -1 | undefined; ten?: 1 | -1 | undefined; createdAt?: 1 | -1 | undefined; updatedAt?: 1 | -1 | undefined; } | undefined; setSort: Dispatch<SetStateAction<{ _id?: 1 | ... 1 more ... | undefined; ma?: 1 | ... 1 more ... | undefined; ten?: 1 | ... 1 more ... | undefined; cre...'.
+src/pages/QuanLyPhongHoc/components/Form.tsx(6,42): error TS2339: Property 'record' does not exist on type '{ sort: { _id?: 1 | -1 | undefined; ma?: 1 | -1 | undefined; ten?: 1 | -1 | undefined; createdAt?: 1 | -1 | undefined; updatedAt?: 1 | -1 | undefined; } | undefined; setSort: Dispatch<SetStateAction<{ _id?: 1 | ... 1 more ... | undefined; ma?: 1 | ... 1 more ... | undefined; ten?: 1 | ... 1 more ... | undefined; cre...'.
+src/pages/QuanLyPhongHoc/components/Form.tsx(6,50): error TS2339: Property 'postModel' does not exist on type '{ sort: { _id?: 1 | -1 | undefined; ma?: 1 | -1 | undefined; ten?: 1 | -1 | undefined; createdAt?: 1 | -1 | undefined; updatedAt?: 1 | -1 | undefined; } | undefined; setSort: Dispatch<SetStateAction<{ _id?: 1 | ... 1 more ... | undefined; ma?: 1 | ... 1 more ... | undefined; ten?: 1 | ... 1 more ... | undefined; cre...'.
+src/pages/QuanLyPhongHoc/components/Form.tsx(6,73): error TS2345: Argument of type '"QuanLyPhongHoc.quanlyphonghoc"' is not assignable to parameter of type '"@@initialState" | "danhmuc.chucvu" | "import" | "randomuser" | "thongbao.nhansu" | "thongbao.noticeicon" | "thongbao.receiver" | "thongbao.sinhvien" | "thongbao.thongbao" | "tienich.auditlog" | "tienich.caidat" | "tienich.phanhoi"'.
+src/pages/QuanLyPhongHoc/components/Form.tsx(24,13): error TS2322: Type '{ children: Element; open: any; title: string; onCancel: () => any; onOk: () => void; okText: string; cancelText: string; width: number; destroyOnClose: true; centered: true; }' is not assignable to type 'IntrinsicAttributes & ModalProps & { children?: ReactNode; }'.
+  Property 'open' does not exist on type 'IntrinsicAttributes & ModalProps & { children?: ReactNode; }'.
+src/pages/QuanLyPhongHoc/components/Form.tsx(72,48): error TS2708: Cannot use namespace 'QuanLyPhongHoc' as a value.
+src/pages/QuanLyPhongHoc/components/Form.tsx(73,52): error TS2322: Type 'unknown' is not assignable to type 'Key | null | undefined'.
+src/pages/QuanLyPhongHoc/index.tsx(1,8): error TS6133: 'React' is declared but its value is never read.
+src/pages/QuanLyPhongHoc/index.tsx(10,13): error TS2339: Property 'danhSach' does not exist on type '{ sort: { _id?: 1 | -1 | undefined; ma?: 1 | -1 | undefined; ten?: 1 | -1 | undefined; createdAt?: 1 | -1 | undefined; updatedAt?: 1 | -1 | undefined; } | undefined; setSort: Dispatch<SetStateAction<{ _id?: 1 | ... 1 more ... | undefined; ma?: 1 | ... 1 more ... | undefined; ten?: 1 | ... 1 more ... | undefined; cre...'.
+src/pages/QuanLyPhongHoc/index.tsx(10,23): error TS2339: Property 'deleteModel' does not exist on type '{ sort: { _id?: 1 | -1 | undefined; ma?: 1 | -1 | undefined; ten?: 1 | -1 | undefined; createdAt?: 1 | -1 | undefined; updatedAt?: 1 | -1 | undefined; } | undefined; setSort: Dispatch<SetStateAction<{ _id?: 1 | ... 1 more ... | undefined; ma?: 1 | ... 1 more ... | undefined; ten?: 1 | ... 1 more ... | undefined; cre...'.
+src/pages/QuanLyPhongHoc/index.tsx(10,36): error TS2339: Property 'handleEdit' does not exist on type '{ sort: { _id?: 1 | -1 | undefined; ma?: 1 | -1 | undefined; ten?: 1 | -1 | undefined; createdAt?: 1 | -1 | undefined; updatedAt?: 1 | -1 | undefined; } | undefined; setSort: Dispatch<SetStateAction<{ _id?: 1 | ... 1 more ... | undefined; ma?: 1 | ... 1 more ... | undefined; ten?: 1 | ... 1 more ... | undefined; cre...'.
+src/pages/QuanLyPhongHoc/index.tsx(10,48): error TS2339: Property 'setVisibleForm' does not exist on type '{ sort: { _id?: 1 | -1 | undefined; ma?: 1 | -1 | undefined; ten?: 1 | -1 | undefined; createdAt?: 1 | -1 | undefined; updatedAt?: 1 | -1 | undefined; } | undefined; setSort: Dispatch<SetStateAction<{ _id?: 1 | ... 1 more ... | undefined; ma?: 1 | ... 1 more ... | undefined; ten?: 1 | ... 1 more ... | undefined; cre...'.
+src/pages/QuanLyPhongHoc/index.tsx(10,64): error TS2339: Property 'setRecord' does not exist on type '{ sort: { _id?: 1 | -1 | undefined; ma?: 1 | -1 | undefined; ten?: 1 | -1 | undefined; createdAt?: 1 | -1 | undefined; updatedAt?: 1 | -1 | undefined; } | undefined; setSort: Dispatch<SetStateAction<{ _id?: 1 | ... 1 more ... | undefined; ma?: 1 | ... 1 more ... | undefined; ten?: 1 | ... 1 more ... | undefined; cre...'.
+src/pages/QuanLyPhongHoc/index.tsx(10,87): error TS2345: Argument of type '"QuanLyPhongHoc.quanlyphonghoc"' is not assignable to parameter of type '"@@initialState" | "danhmuc.chucvu" | "import" | "randomuser" | "thongbao.nhansu" | "thongbao.noticeicon" | "thongbao.receiver" | "thongbao.sinhvien" | "thongbao.thongbao" | "tienich.auditlog" | "tienich.caidat" | "tienich.phanhoi"'.
+src/pages/QuanLyPhongHoc/index.tsx(36,13): error TS2322: Type '{ text: unknown; value: unknown; }[]' is not assignable to type 'ColumnFilterItem[]'.
+  Type '{ text: unknown; value: unknown; }' is not assignable to type 'ColumnFilterItem'.
+    Types of property 'value' are incompatible.
+      Type 'unknown' is not assignable to type 'string | number | boolean'.
+src/pages/QuanLyPhongHoc/index.tsx(36,36): error TS2708: Cannot use namespace 'QuanLyPhongHoc' as a value.
+src/pages/QuanLyPhongHoc/index.tsx(39,39): error TS2708: Cannot use namespace 'QuanLyPhongHoc' as a value.
+src/pages/QuanLyPhongHoc/index.tsx(40,31): error TS2708: Cannot use namespace 'QuanLyPhongHoc' as a value.
+src/pages/QuanLyPhongHoc/index.tsx(75,29): error TS2322: Type '{ children: Element; title: string; description: string; onConfirm: () => any; disabled: boolean; placement: "topLeft"; }' is not assignable to type 'IntrinsicAttributes & PopconfirmProps & RefAttributes<unknown>'.
+  Property 'description' does not exist on type 'IntrinsicAttributes & PopconfirmProps & RefAttributes<unknown>'.
+src/pages/QuanLyPhongHoc/index.tsx(88,43): error TS7006: Parameter 'item' implicitly has an 'any' type.
+info Visit https://yarnpkg.com/en/docs/cli/run for documentation about this command.
