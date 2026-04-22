@@ -32,12 +32,12 @@ const QuanLyPhongHocPage = () => {
             title: 'Loại phòng',
             dataIndex: 'loaiPhong',
             width: 140,
-            // Lấy danh sách Enum tĩnh làm Filter
-            filters: ['Lý thuyết', 'Thực hành', 'Hội trường'].map(val => ({ text: val, value: val })),
+            // Lấy danh sách Enum tự động làm Filter
+            filters: Object.values(QuanLyPhongHoc.EnumLoaiPhong).map(val => ({ text: val, value: val })),
             onFilter: (value, record) => record.loaiPhong === value,
             render: (val) => {
-                const color = val === 'Lý thuyết' ? 'blue'
-                    : val === 'Thực hành' ? 'green'
+                const color = val === QuanLyPhongHoc.EnumLoaiPhong.LY_THUYET ? 'blue'
+                    : val === QuanLyPhongHoc.EnumLoaiPhong.THUC_HANH ? 'green'
                         : 'volcano';
                 return <Tag color={color}>{val}</Tag>;
             }
